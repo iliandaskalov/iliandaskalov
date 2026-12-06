@@ -10,6 +10,7 @@ Systems Administrator in San Diego. I run Microsoft 365 for a multi-brand hospit
 |---|---|
 | [it-knowledge-assistant](https://github.com/iliandaskalov/it-knowledge-assistant) | RAG assistant (Python, Claude API, ChromaDB) that answers IT troubleshooting questions from 240 sanitized write-ups with cited sources. Includes a tested sanitizer and a real-data evaluation. |
 | [wazuh-anomaly-digest](https://github.com/iliandaskalov/wazuh-anomaly-digest) | Read-only PowerShell digest that turns 24 hours of Wazuh alerts into a daily "what's abnormal and what to do" email. In daily production. |
+| [domain-watch](https://github.com/iliandaskalov/domain-watch) | Read-only PowerShell check of public DNS for every company domain: SPF (including the 10-lookup limit), DMARC, Microsoft 365 DKIM, nameserver changes and expiry. Emails only when something needs review. |
 
 **Next up:** a PowerShell and Microsoft Graph offboarding toolkit with dry-run mode, safety checks, and Pester tests.
 
