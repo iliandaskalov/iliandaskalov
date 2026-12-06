@@ -1,4 +1,4 @@
-### Hi, I'm Ilian 👋
+### Hi, I'm Ilian
 
 Systems Administrator in San Diego. I run Microsoft 365 for a multi-brand hospitality group and automate the parts of IT that shouldn't need a human every time.
 
